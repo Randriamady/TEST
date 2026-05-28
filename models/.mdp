@@ -1,0 +1,13 @@
+host:
+db.vqisaqmicywibkatnwqr.supabase.co
+
+port:
+5432
+
+database:
+postgres
+
+user:
+postgres
+
+postgresql://postgres:[YOUR-PASSWORD]@db.vqisaqmicywibkatnwqr.supabase.co:5432/postgres
